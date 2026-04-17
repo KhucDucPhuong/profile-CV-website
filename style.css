@@ -1,0 +1,195 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* <!----- NAV -----> */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background:#00cec9;
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+
+}
+
+.avatar {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border:5px solid #81ecec;
+    margin-top: 80px;
+    margin-bottom: 40px;
+}
+
+.menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li {
+    margin-bottom: 40px;
+    font-size: 18px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.menu a:hover {
+    color: white;   
+    opacity: 0.5;     
+}
+
+.menu a.no-hover {
+    transition: none;
+}
+.menu a.no-hover:hover {
+    color: #ffeaa7;
+    opacity: 1
+}
+
+/* <----- MAIN -----> */
+main {
+    margin-left: 260px;
+    padding: 50px;
+}
+
+hr {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+/* <----- SECTION-1 -----> */
+
+.content-1 h1 {
+    font-size: 50px;
+}
+
+.content-1 h2 {
+    margin-bottom: 30px;
+    font-size: 35px;
+}
+
+.job-title {
+    width: fit-content;
+    border-bottom: 2px solid black;
+}
+
+.content-1 span {
+    font-size: 20px;
+    margin-right: 60px;
+}
+
+.goal {
+    padding: 30px;
+    background: #dfe6e9;
+    border-left: 10px solid #d63031;
+    border-radius: 10px;
+    margin-top: 30px;
+    font-size: 24px;
+    line-height: 1.5;
+}
+
+/* <----- SECTION-2 -----> */
+.content-2 h3 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.content-2 .project-1 {
+    margin-bottom: 20px;
+}
+
+.content-2 ul {
+    list-style-type: "- ";
+    list-style-position: inside;
+    margin-bottom: 5px;
+}
+
+.project-1 div {
+    font-size: 25px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.project-1 li {
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+.tools div {
+    font-size: 25px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.tools li {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+/* <----- SECTION-3 -----> */
+.content-3 h3 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.content-3 div {
+    font-size: 25px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.content-3 ul {
+    list-style: none;
+}
+
+.content-3 li {
+    display: inline-block; /* quan trọng */
+    background: #dfe6e9;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 20px;
+    font-size: 30px;
+}
+
+/* <----- SECTION-4 -----> */
+.content-4 h3 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.content-4 p {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
